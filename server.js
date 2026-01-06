@@ -3,6 +3,7 @@ const cors = require('cors');
 const db = require('./db'); 
 const authRoutes = require('./routes/authRoutes'); // Imports your signup/login logic
 const productRoutes = require('./routes/productRoutes');
+const orderRoutes = require('./routes/orderRoutes');
 
 const app = express();
 
